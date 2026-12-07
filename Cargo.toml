@@ -42,7 +42,7 @@ libproc = "0.15"
 mimalloc = { version = "0.1", optional = true }
 
 [target.'cfg(target_os = "windows")'.dependencies.windows-sys]
-version = "0.61"
+version = "0.101"
 features = [
   "Wdk_Foundation",
   "Wdk_System_SystemInformation",
